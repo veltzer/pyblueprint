@@ -1,6 +1,7 @@
 """
 This is the module of pyblueprint
 """
+
 import svgwrite
 import svgwrite.shapes
 import svgwrite.text
